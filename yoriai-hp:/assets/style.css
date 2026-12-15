@@ -117,6 +117,7 @@ section{padding:144px 0;}
 
 /* PLANS */
 #plans{background:var(--wh);}
+#career #plans{background:none;}
 .plans-cat{display:flex;align-items:center;gap:16px;margin:0 0 0;padding-bottom:14px;}
 .plans-cat-label{font-size:.8rem;font-weight:700;white-space:nowrap;color:var(--ink)!important;}
 .plans-cat-rule{display:none;}
@@ -356,6 +357,18 @@ footer{background:var(--bk);color:var(--wh);padding:96px 0 40px;overflow:hidden;
 .csv-no{font-family:var(--en);font-size:.9rem;font-weight:600;color:var(--brand);margin-bottom:24px;}
 .csv-name{font-size:1.2rem;font-weight:700;margin-bottom:12px;}
 .csv-body{font-size:.88rem;color:rgba(255,255,255,.68);line-height:1.95;}
+.csv-out{font-size:.8rem;font-weight:700;color:var(--brand);margin-top:16px;}
+.career-roles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:-48px 0 96px;}
+.crl{border:1px solid rgba(255,255,255,.18);border-radius:4px;padding:32px;}
+.crl-h{font-size:1.05rem;font-weight:700;margin-bottom:20px;}
+.career-referral{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 48px;border:1px solid rgba(255,255,255,.18);border-radius:4px;padding:40px;margin:-48px 0 96px;}
+.crf-h{font-size:1.2rem;font-weight:700;margin:12px 0;}
+.crf-body{font-size:.88rem;color:rgba(255,255,255,.68);line-height:1.95;}
+.career-referral .cpl-list{align-self:end;}
+.crf-price{grid-column:1/-1;font-size:1.1rem;font-weight:700;color:var(--brand);}
+.crf-note{grid-column:1/-1;font-size:.78rem;color:rgba(255,255,255,.55);line-height:1.9;}
+@media(max-width:600px){.career-referral{grid-template-columns:1fr;padding:24px;margin:-32px 0 64px;}}
+@media(max-width:600px){.career-roles{grid-template-columns:1fr;margin:-32px 0 64px;}.crl{padding:24px;}}
 #career .plans-cat-label{color:var(--wh)!important;}
 #career .plans-cat{border-bottom:1px solid rgba(255,255,255,.2);margin-bottom:24px;}
 .career-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}

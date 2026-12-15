@@ -60,7 +60,7 @@ if(_form)_form.addEventListener('submit',async function(e){
       if(r.status==='ok'){res.className='fr ok';res.textContent='送信しました。自動返信メールをご確認ください。担当者より24時間以内にご連絡します。';this.reset();dl('form_success',data.plan);}
       else throw new Error(r.message);
     }
-  }catch(err){res.className='fr err';res.textContent='送信に失敗しました。お電話（080-5360-8397）またはメール（info@yoriai-info.jp）でご連絡ください。';dl('form_error');}
+  }catch(err){res.className='fr err';res.textContent='送信に失敗しました。お電話（080-5360-8397）またはメール（info@yoriai-info.com）でご連絡ください。';dl('form_error');}
   finally{btn.disabled=false;btn.textContent='無料相談を申し込む';}
 });
 // ━━ 表示演出（ナビの区切り線・スクロール表示・プランカードのキーボード操作） ━━
