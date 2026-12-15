@@ -33,7 +33,7 @@
 <meta property="og:site_name" content="Yoriai（ヨリアイ）｜採用支援・事務代行">
 <meta property="og:title" content="お問い合わせ・無料相談｜合同会社Yoriai">
 <meta property="og:description" content="合同会社Yoriaiへのお問い合わせ・無料相談はこちら。採用支援・事務代行について、電話・メール・LINE・フォームで受け付けています。原則1営業日以内にご返信します。">
-<meta property="og:image" content="https://yoriai-info.jp/ogp.png">
+<meta property="og:image" content="https://yoriai-info.jp/ogp.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
@@ -41,7 +41,7 @@
 <meta name="twitter:site" content="@yoriai_bpo">
 <meta name="twitter:title" content="お問い合わせ・無料相談｜合同会社Yoriai">
 <meta name="twitter:description" content="合同会社Yoriaiへのお問い合わせ・無料相談はこちら。採用支援・事務代行について、電話・メール・LINE・フォームで受け付けています。原則1営業日以内にご返信します。">
-<meta name="twitter:image" content="https://yoriai-info.jp/ogp.png">
+<meta name="twitter:image" content="https://yoriai-info.jp/ogp.jpg">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -73,7 +73,7 @@
     <ul class="nav-links" id="nav-links">
       <li><a href="/career/" onclick="dl('nav_career')">採用支援</a></li>
       <li><a href="/works/" onclick="dl('nav_works')">事務代行</a></li>
-      <li><a href="/works/#faq" onclick="dl('nav_faq')">よくある質問</a></li>
+      <li><a href="/career/#faq" onclick="dl('nav_faq')">よくある質問</a></li>
       <li><a href="/#company" onclick="dl('nav_company')">会社概要</a></li>
       <li class="nav-links-cta"><a href="/contact/" onclick="dl('nav_menu_cta')">無料相談</a></li>
     </ul>
@@ -101,22 +101,23 @@
     <div class="contact-split">
       <div class="cic">
         <div class="cic-logo"><img src="/logo.png" alt="Yoriai"></div>
-        <div class="ci-item"><div class="ci-lbl">電話</div><div class="ci-val">080-5360-8397</div><div class="ci-note">平日 9:00〜18:00</div></div>
-        <div class="ci-item"><div class="ci-lbl">メール</div><div class="ci-val">info@yoriai-info.com</div><div class="ci-note">24時間受付 / 原則1営業日以内に返信</div></div>
+        <div class="ci-item"><div class="ci-lbl">電話</div><div class="ci-val"><a href="tel:080-5360-8397" onclick="dl('tel_click','contact_panel')">080-5360-8397</a></div><div class="ci-note">平日 9:00〜18:00</div></div>
+        <div class="ci-item"><div class="ci-lbl">メール</div><div class="ci-val"><a href="mailto:info@yoriai-info.com" onclick="dl('mail_click','contact_panel')">info@yoriai-info.com</a></div><div class="ci-note">24時間受付 / 原則1営業日以内に返信</div></div>
         <div class="ci-item"><div class="ci-lbl">所在地</div><div class="ci-val">大阪府</div><div class="ci-note">紙書類の持ち込み・受け渡しが可能です</div></div>
-        <a href="https://lin.ee/NpKAk5d" target="_blank" class="line-btn" style="margin-top:24px" onclick="dl('line_click','contact_panel')">LINEで相談する →</a>
+        <a href="https://lin.ee/NpKAk5d" target="_blank" rel="noopener" class="line-btn" style="margin-top:24px" onclick="dl('line_click','contact_panel')">LINEで相談する →</a>
       </div>
       <div class="cfc" id="contact-form">
         <div class="form-title">無料相談フォーム</div>
-        <div class="form-sub">送信後、確認の自動返信メールをお送りします。担当者から原則1営業日以内にご連絡します。</div>
-        <form id="inquiry-form">
-          <div class="form-row"><div class="fg"><label class="fl">会社名<span class="req"> *</span></label><input type="text" name="company" class="fi" placeholder="例：株式会社〇〇" required></div><div class="fg"><label class="fl">お名前<span class="req"> *</span></label><input type="text" name="name" class="fi" placeholder="例：山田 太郎" required></div></div>
-          <div class="form-row"><div class="fg"><label class="fl">電話番号<span class="req"> *</span></label><input type="tel" name="phone" class="fi" placeholder="例：06-XXXX-XXXX" required></div><div class="fg"><label class="fl">メールアドレス<span class="req"> *</span></label><input type="email" name="email" class="fi" placeholder="例：info@example.com" required></div></div>
-          <div class="form-row"><div class="fg"><label class="fl">業種</label><select name="industry" class="fi"><option value="">選択してください</option><option>製造業・町工場</option><option>建設業・設備工事</option><option>不動産業</option><option>介護・福祉</option><option>士業事務所</option><option>医療クリニック</option><option>IT・Web</option><option>小売・サービス業</option><option>運送・物流</option><option>その他</option></select></div><div class="fg"><label class="fl">ご希望のプラン</label><select name="plan" class="fi" onchange="dl('form_plan_select',this.value)"><option value="">選択してください</option><option>経理サポート（¥20,000〜）</option><option>営業事務サポート（¥25,000〜）</option><option>データ整理・DX（¥30,000〜）</option><option>勤怠・給与サポート（¥15,000〜）</option><option>総務サポート（¥20,000〜）</option><option>秘書代行（¥30,000〜）</option><option>採用支援（CAREER）</option><option>複数プランを検討中</option><option>まだ決まっていない</option></select></div></div>
-          <div class="form-row full"><div class="fg"><label class="fl">お問い合わせ内容</label><textarea name="message" class="fi" placeholder="募集したい職種・人数・時期や、お困りの事務作業など、何でもお気軽にご記入ください。"></textarea></div></div>
+        <div class="form-sub">30分の無料相談のお申し込みフォームです。担当者から原則1営業日以内にご連絡します。</div>
+        <form id="inquiry-form" style="position:relative">
+          <div class="form-row"><div class="fg"><label class="fl" for="f-company">会社名<span class="req"> *</span></label><input type="text" name="company" id="f-company" autocomplete="organization" class="fi" placeholder="例：株式会社〇〇" required></div><div class="fg"><label class="fl" for="f-name">お名前<span class="req"> *</span></label><input type="text" name="name" id="f-name" autocomplete="name" class="fi" placeholder="例：山田 太郎" required></div></div>
+          <div class="form-row"><div class="fg"><label class="fl" for="f-phone">電話番号<span class="req"> *</span></label><input type="tel" name="phone" id="f-phone" autocomplete="tel" class="fi" placeholder="例：06-XXXX-XXXX" required></div><div class="fg"><label class="fl" for="f-email">メールアドレス<span class="req"> *</span></label><input type="email" name="email" id="f-email" autocomplete="email" class="fi" placeholder="例：info@example.com" required></div></div>
+          <div class="form-row"><div class="fg"><label class="fl" for="f-industry">業種</label><select name="industry" id="f-industry" class="fi"><option value="">選択してください</option><option>製造業・町工場</option><option>建設業・設備工事</option><option>不動産業</option><option>介護・福祉</option><option>士業事務所</option><option>医療クリニック</option><option>IT・Web</option><option>小売・サービス業</option><option>運送・物流</option><option>その他</option></select></div><div class="fg"><label class="fl" for="f-plan">ご希望のプラン</label><select name="plan" id="f-plan" class="fi" onchange="dl('form_plan_select',this.value)"><option value="">選択してください</option><optgroup label="採用支援"><option>採用支援（プランは相談して決めたい）</option><option>採用支援：START（月額20万円〜・税別）</option><option>採用支援：GROWTH（月額35万円〜・税別）</option><option>採用支援：PARTNER（月額60万円〜・税別）</option><option>社員紹介の制度づくり（オプション）</option></optgroup><optgroup label="事務代行"><option>事務代行：経理サポート（月額2万円〜・税別）</option><option>事務代行：営業事務サポート（月額2.5万円〜・税別）</option><option>事務代行：データ整理・DX（月額3万円〜・税別）</option><option>事務代行：勤怠・給与サポート（月額1.5万円〜・税別）</option><option>事務代行：総務サポート（月額2万円〜・税別）</option><option>事務代行：秘書代行（月額3万円〜・税別）</option></optgroup><option>採用支援と事務代行の両方</option><option>まだ決まっていない</option></select></div></div>
+          <div class="form-row full"><div class="fg"><label class="fl" for="f-message">お問い合わせ内容</label><textarea name="message" id="f-message" class="fi" placeholder="募集したい職種・人数・時期や、お困りの事務作業など、何でもお気軽にご記入ください。"></textarea></div></div>
+          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>この欄は空のままにしてください<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
           <button type="submit" class="fs" id="f-submit">無料相談を申し込む</button>
           <div class="fn">入力いただいた情報はお問い合わせへの回答にのみ使用します。</div>
-          <div class="fr" id="f-result"></div>
+          <div class="fr" id="f-result" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>
@@ -128,19 +129,19 @@
     <p class="ft-big" aria-hidden="true">Yoriai</p>
     <div class="ft-nav">
       <div><p class="ft-h">Service</p><a href="/career/">採用支援（CAREER）</a><a href="/works/">事務代行（WORKS）</a></div>
-      <div><p class="ft-h">Company</p><a href="/#company">会社概要</a><a href="/works/#faq">よくある質問</a><a href="/contact/">お問い合わせ</a></div>
+      <div><p class="ft-h">Company</p><a href="/#company">会社概要</a><a href="/career/#faq">よくある質問（採用）</a><a href="/works/#faq">よくある質問（事務）</a><a href="/contact/">お問い合わせ</a></div>
       <div><p class="ft-h">Contact</p><a href="mailto:info@yoriai-info.com">info@yoriai-info.com</a><a href="tel:080-5360-8397">080-5360-8397</a><span>大阪府</span></div>
     </div>
     <div class="ft-row">
       <div class="ft-logo"><img src="/logo.png" alt="Yoriai"></div>
-      <div class="ft-copy">※ 掲載している写真はイメージです。<br>© 2025 合同会社Yoriai</div>
+      <div class="ft-copy">※ 掲載している写真はイメージです。<br>© 2026 合同会社Yoriai</div>
     </div>
   </div>
 </footer>
 
 <!-- FLOATING -->
-<div class="float-wrap">
-  <a href="https://lin.ee/NpKAk5d" target="_blank" class="fl-btn fl-line" onclick="dl('line_click','float')">LINE<span class="lbl">で相談</span></a>
+<div class="float-wrap" aria-label="ご相談の窓口">
+  <a href="https://lin.ee/NpKAk5d" target="_blank" rel="noopener" class="fl-btn fl-line" onclick="dl('line_click','float')">LINE<span class="lbl">で相談</span></a>
   <a href="tel:080-5360-8397" class="fl-btn fl-tel" onclick="dl('tel_click','float')">電話<span class="lbl">で相談</span></a>
 </div>
 
