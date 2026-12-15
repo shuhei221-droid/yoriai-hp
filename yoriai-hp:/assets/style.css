@@ -510,3 +510,35 @@ footer{background:var(--bk);color:var(--wh);padding:96px 0 40px;overflow:hidden;
   .ft-nav div:last-child{grid-column:1/-1;}
   .page-contact #contact{padding-top:56px;}
 }
+
+/* ━━ UI/UX 改善（2026-12） ━━ */
+.float-wrap{transition:opacity var(--t),transform var(--t);}
+.float-wrap.is-hidden{opacity:0;transform:translateY(16px);pointer-events:none;}
+.fl-form{background:var(--brand);}
+.fr a{text-decoration:underline;}
+.ci-val a:hover{color:var(--brand);}
+.hero-tag{font-size:.82rem;opacity:.85;}
+/* career: plan CTAs */
+.cpl{display:flex;flex-direction:column;}
+.cpl-list{margin-bottom:28px;}
+.cpl-cta{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:.88rem;font-weight:700;transition:background var(--t),border-color var(--t),color var(--t);}
+.cpl-cta:hover{background:var(--wh);color:var(--ink);border-color:var(--wh);}
+.cpl-rec .cpl-cta{background:var(--brand);border-color:var(--brand);color:var(--wh);}
+.cpl-rec .cpl-cta:hover{background:var(--brand-dk);border-color:var(--brand-dk);color:var(--wh);}
+.cpl-rec .cpl-sub{opacity:.75;}
+.crf-cta{grid-column:1/-1;justify-self:start;margin-top:0;}
+.career-referral .cpl-list{margin-bottom:0;}
+.page-career #steps{background:var(--gr);}
+.page-career #faq .section-body a:hover{color:var(--brand);}
+@media(max-width:600px){
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom));}
+  .float-wrap{left:0;right:0;bottom:0;flex-direction:row;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--rule);align-items:stretch;}
+  .fl-btn{flex:1;justify-content:center;padding:13px 8px;box-shadow:none;font-size:.86rem;}
+  .fl-form{flex:1.4;}
+  .crf-cta{justify-self:stretch;}
+  .cpl-cta{width:100%;}
+}
+.fl-tel{border:1px solid rgba(255,255,255,.28);}
+@media(min-width:601px){.fl-form{display:none;}}
+#career .plans-cat-label{font-size:1.3rem;letter-spacing:.02em;}
+@media(max-width:1024px){.page-contact .cfc{order:-1;}}
