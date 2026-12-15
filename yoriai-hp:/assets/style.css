@@ -365,6 +365,7 @@ footer{background:var(--bk);color:var(--wh);padding:96px 0 40px;overflow:hidden;
 .crf-h{font-size:1.2rem;font-weight:700;margin:12px 0;}
 .crf-body{font-size:.88rem;color:rgba(255,255,255,.68);line-height:1.95;}
 .career-referral .cpl-list{align-self:end;}
+.crf-price{grid-column:1/-1;font-size:1.1rem;font-weight:700;color:var(--brand);}
 .crf-note{grid-column:1/-1;font-size:.78rem;color:rgba(255,255,255,.55);line-height:1.9;}
 @media(max-width:600px){.career-referral{grid-template-columns:1fr;padding:24px;margin:-32px 0 64px;}}
 @media(max-width:600px){.career-roles{grid-template-columns:1fr;margin:-32px 0 64px;}.crl{padding:24px;}}
